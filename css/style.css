@@ -1,0 +1,73 @@
+.grid_1-1-1 {
+  display: grid;
+}
+.grid_1-1-1-1 {
+  display: grid;
+}
+.section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.sections {
+  display: grid;
+  grid-template-columns: 2fr;
+}
+.ctagrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+@media (min-width: 800px) {
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .image-boxxx {
+    padding: 15px;
+    width: 500px;
+  }
+  .image-box {
+    padding: 0px;
+    width: 200px;
+  }
+  .bodyopskrift {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(#000000, #050200);
+    color: rgb(255, 255, 255);
+    font-size: 35px;
+  }
+  .cta {
+    background: linear-gradient(to right, #3d5c3c, #461e09);
+    background-color: #3d5c3c;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-size: 40px;
+    border-radius: 30px;
+    text-align: center;
+  }
+  .ctas {
+    background: linear-gradient(to right, #3d5c3c, #060201);
+    background-color: #3d5c3c;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 25px;
+    text-align: center;
+  }
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+/* .ctagrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+} */
